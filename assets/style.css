@@ -325,3 +325,12 @@ th { background: var(--fk-paper-2); border-bottom: 1px solid var(--fk-line); col
    23 Sep). The tabs stay; the header keeps the logo and Home on every
    width, as it already did on phones. */
 body:has(.legal-nav) .site-nav a:not(.home) { display: none; }   /* /l/ has no tabs, so it keeps its links */
+
+/* Small phones (5 Oct 2026, client on a 360px Galaxy S23: "font size looks
+   very huge"). Body text stays 16px, the readable minimum on a phone; the
+   page title, section heads and the opening paragraph come down a step. */
+@media (max-width: 420px) {
+  .page h1 { font-size: 26px; }
+  .page h2 { font-size: 20px; }
+  .lead { font-size: 16px; }
+}
