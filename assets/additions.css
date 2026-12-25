@@ -48,3 +48,16 @@
   .invite__text{ flex-basis:100%; }
   .invite__copy{ margin-left:auto; }
 }
+
+/* The app is on Google Play (D419, 25 Dec 2026): that pill is a link and looks
+   available; the App Store pill keeps "Coming soon" and opens the waitlist. */
+a.store{ cursor:pointer; transition:border-color .2s; }
+a.store:hover{ border-color:var(--ink-3); }
+.store--live,a.store--live:hover{ border-color:var(--ink); color:var(--ink); }
+.store--live b{ color:var(--ink); }
+.store--live i{ color:var(--teal-deep); }
+
+/* The big headline: the feet of g and y were cut off flat (25 Dec 2026). Manrope's
+   g reaches .255em under its line and the line's box ended at .23em. The margin
+   takes the extra room back, so nothing moves. */
+.hero h1 .ln{ padding-bottom:.14em; margin-bottom:-.14em; }

@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.fleekart.app",
       "sha256_cert_fingerprints": [
-        "C2:D5:B8:46:95:B1:1F:44:94:76:F5:2E:85:B8:47:73:4F:4C:67:B6:29:AB:02:55:91:1E:0E:48:B0:4A:EB:6E"
+        "C2:D5:B8:46:95:B1:1F:44:94:76:F5:2E:85:B8:47:73:4F:4C:67:B6:29:AB:02:55:91:1E:0E:48:B0:4A:EB:6E",
+        "EE:76:62:41:91:FE:96:67:87:83:04:F3:F8:85:74:FC:FB:DD:7E:87:81:D1:CA:D5:33:89:18:C1:78:FF:B0:E0"
       ]
     }
   },

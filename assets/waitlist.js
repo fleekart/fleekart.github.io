@@ -1,6 +1,9 @@
 /* "Get notified" (founder, 23 Sep 2026).
  *
- * Every Get notified link keeps its mailto: href, so a visitor without
+ * Since the app is on Google Play (D419, 25 Dec 2026) the list is only for the
+ * App Store: the App Store pill opens it, every other button goes to Play.
+ *
+ * A Get notified link keeps its mailto: href, so a visitor without
  * JavaScript still has a way to ask. With it, the click opens a small form
  * that posts an email and an area to /v1/waitlist on this same origin (Caddy
  * routes it to the API). If the post cannot reach the API - the GitHub Pages
@@ -13,7 +16,7 @@
   var form = document.getElementById('wlForm');
   var status = document.getElementById('wlStatus');
   var submit = form.querySelector('button[type="submit"]');
-  var MAILTO = 'mailto:info@fleekart.com?subject=Notify%20me%20when%20Fleekart%20launches';
+  var MAILTO = 'mailto:info@fleekart.com?subject=Notify%20me%20when%20Fleekart%20is%20on%20the%20App%20Store';
 
   function say(text, kind) {
     status.textContent = text;
@@ -54,7 +57,7 @@
         if (r.status === 202) {
           form.reset();
           form.hidden = true;
-          say("You're on the list. We'll email you once, on launch day.", 'ok');
+          say("You're on the list. We'll email you once, when Fleekart is on the App Store.", 'ok');
         } else if (r.status === 422) {
           say('Please check your email address.', 'err');
         } else if (r.status === 429) {
