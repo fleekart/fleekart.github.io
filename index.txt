@@ -11,7 +11,7 @@ f:I[68027,["$2"],"default",1]
 :HL["/assets/Manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/assets/v2.css?v=89feee09","style"]
 :HL["/assets/additions.css?v=ac99d868","style"]
-6:Td6ff,<a class="skip" href="#main">Skip to content</a>
+6:Td6fe,<a class="skip" href="#main">Skip to content</a>
 <!-- ══ INK ILLUSTRATION LIBRARY ══════════════════════════════════ -->
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
 <defs>
@@ -552,7 +552,7 @@ f:I[68027,["$2"],"default",1]
               <span class="earn__n"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-plink"/></svg><span class="earn__word">Per item</span> <small>someone grabs</small></span>
               Drop Useful Items
             </dt>
-            <dd>Look around your house for clothes, toys, books, or gadgets you no longer use. Post them on Fleekart and collect Plinks once the item is handed over (a 10% platform share is kept back).</dd>
+            <dd>Look around your house for clothes, toys, books, or gadgets you no longer use. Post them on Fleekart and collect Plinks once the item is handed over (a 5% platform share is kept back).</dd>
           </div>
           <div class="earn__tile">
             <dt>
