@@ -11,7 +11,7 @@ f:I[68027,["$2"],"default",1]
 :HL["/assets/Manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/assets/v2.css?v=89feee09","style"]
 :HL["/assets/additions.css?v=ac99d868","style"]
-6:Td6fe,<a class="skip" href="#main">Skip to content</a>
+6:Td6ff,<a class="skip" href="#main">Skip to content</a>
 <!-- ══ INK ILLUSTRATION LIBRARY ══════════════════════════════════ -->
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
 <defs>
@@ -544,7 +544,7 @@ f:I[68027,["$2"],"default",1]
               <span class="earn__n"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-plink"/></svg>3,000 <small>on sign-up</small></span>
               Welcome Bonus
             </dt>
-            <dd>Get 3,000 free Plinks as soon as you sign up and verify your phone number, so you can start claiming items right away!</dd>
+            <dd>Get 3,000 free Plinks as soon as you sign up and verify your email address, so you can start claiming items right away!</dd>
             <dd class="earn__eg">In the demo above, that is the jacket, the books, the headphones and the camera - with Plinks to spare.</dd>
           </div>
           <div class="earn__tile">
